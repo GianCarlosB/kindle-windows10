@@ -1,0 +1,16 @@
+# Pacotes baixados e arquivos temporarios do script.
+# So a pasta e versionada: o .gitkeep existe porque o git nao guarda pasta vazia.
+/packages/*
+!/packages/.gitkeep
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
