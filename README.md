@@ -1,4 +1,4 @@
-# Kindle Windows 10
+# kindle-windows10
 
 Script que instala, atualiza e desinstala no Windows 10 a versão atual do Kindle para PC, que a Amazon distribui pela Microsoft Store apenas para o Windows 11.
 
